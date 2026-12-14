@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://alpha-0619.github.io/taiwan-menus/sitemap.xml
 Sitemap: https://alpha-0619.github.io/bangkok-menus/sitemap.xml
+Sitemap: https://alpha-0619.github.io/singapore-menus/sitemap.xml
